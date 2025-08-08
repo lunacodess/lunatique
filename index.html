@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lunatique</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="hero">
+      <h1>Lunatique</h1>
+      <p>Soft fashion for soft souls</p>
+      <a href="#products" class="cta-btn">Shop Now</a>
+    </header>
+  
+    <section id="products" class="product-section">
+      <h2>Our Latest Collection</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="images/fullredset.jpg" alt="Set" class="collection-img">
+          <p>Full Red Set</p>
+          <span>4500DA</span>
+        </div>
+        <div class="product-card">
+          <img src="images/redskirt.jpg" alt="Skirt" class="collection-img">
+          <p>Red Skirt</p>
+          <span>2100DA</span>
+        </div>
+        <div class="product-card">
+            <img src="images/ginghamtop.jpg" alt="TOP" class="collection-img" />
+            <p>Gingham Top</p>
+            <span>2200DA</span>
+          </div>
+        <div class="product-card">
+          <img src="images/cuteset.jpg" alt="Set">
+          <p>Cute Set</p>
+          <span>3500DA</span>
+        </div>
+      </div>
+    </section>
+    <center><a href="collection.html" class="collection-link">See All Store Items →</a></center>
+    <section class="order-section">
+        <h2>Place an Order</h2>
+        <form class="order-form" action="https://formspree.io/f/mvgrndjl" method="POST">
+
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+      
+          <label for="email">Address</label>
+          <input type="text" id="text" name="Address" placeholder="your address" required />
+          <label for="email">Phone Number</label>
+          <input type="phone number" id="phone number" name="phone number" placeholder="your phone number" required />
+      
+          <label for="product">Product</label>
+          <input type="text" id="product" name="product" placeholder="Product Name" required />
+      
+          <label for="size">Size</label>
+          <select id="size" name="size" required>
+            <option value="">Choose size</option>
+            <option value="XS">XS</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+      
+          <button type="submit">Send Order</button>
+        </form>
+      </section>
+      <section class="about">
+        <p>
+          Soft threads, gentle hearts. <br />
+          Every piece at <strong>Lunatique</strong> is stitched with daydreams, slow moments, and delicate rebellion.
+        </p>
+      </section>
+      
+      <footer>
+        <p>Connect with us</p>
+        <div class="socials">
+          <a href="mailto:lunatique@softmail.com">Email</a>
+          <a href="https://instagram.com/">Instagram</a>
+          <a href="https://pinterest.com/">Pinterest</a>
+        </div>
+      </footer>
+
+  </body>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const product = urlParams.get('product');
+    if (product) {
+      const input = document.querySelector('input[name="product"]');
+      if (input) {
+        input.value = product;
+      }
+    }
+  </script>
+  
+</html>
